@@ -1,0 +1,12 @@
+ID,Fonctionnalité,Scénario de test,Résultat attendu,Résultat obtenu,Statut,Date
+TC-001,Connexion,Se connecter,Accès au catalogue,Connexion résussie,PASS,
+TC-002,Catalogue,Afficher les produits,Produits visibles,Produits affchés,PASS,
+TC-003,Panier,Ajouter des produits,Produits ajoutés,Ajout réussi,PASS,
+TC-004,Panier,Retirer des produits,Produits retirés,Retrait réussi,PASS,
+TC-005,Tri,Trier de A à Z,Ordre alphabetique A-Z,Tri réussi,PASS,
+TC-006,Tri,Prix croissant,Prix le plus bas au plus haut,Tri réussi,PASS,
+TC-007,Commande,Ajouter dans le panier,Affichage produits dans le panier,Réussi,PASS,
+TC-008,Commande,Click sur check,Affichage formulaire d'info,Réussi,PASS,
+TC-009,Commande,Remplir les informations,Accès au récap de la commande,Réussi,PASS,
+TC-010,Commande,Vérifier le récap,Récap vérifié,Réussi,PASS,
+TC-011,Commande,Click sur finish,Confirmation de la commande,Réussi,PASS,
