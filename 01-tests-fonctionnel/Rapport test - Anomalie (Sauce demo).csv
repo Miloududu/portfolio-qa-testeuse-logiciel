@@ -1,0 +1,8 @@
+Bug ID,Titre,Étapes de reproduction,Résultat attendu,Résultat obtenu,Severity,Priority,Statut,Commentaire
+BUG-001,Le produit ajouté n'apparaît pas dans le panier,"1. Se connecter 
+2. Ajouter un produit 
+3. Ouvrir le panier","Le produit devrait s'afficher 
+dans le panier",Panier vide,Majeure,haute,,"Anomalie simulée dans le cadre d'un exercice
+ pratique de tests fonctionnels. 
+Objectif : apprendre à identifier, documenter et
+ prioriser les anomalies logicielles."
