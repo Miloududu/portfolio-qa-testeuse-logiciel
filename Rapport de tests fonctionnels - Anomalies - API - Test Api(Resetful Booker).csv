@@ -1,6 +1,0 @@
-ID,Méthode,URL,Objectif du test,Résultat attendu,Résultat obtenu,Statut
-API-001,GET,/booking,Récupérer la liste des réservations,Code 200 et réponse JSON,"200 OK, JSON visible",PASS
-API-002,GET,/booking/1,Récupérer une réservation par ID,"Code 200 et informations 
-de réservation","200 OK, prénom visible, JSON",PASS
-API-003,POST,/booking,Créer une réservation,"Code 200, bookingid et données enregistrées","Code 200, bookingid et informations visibles",PASS
-API-004,PUT,/booking/{bookingid},Modifier une réservation,Code 200 et données modifiées,200 OK,PASS
